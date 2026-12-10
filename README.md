@@ -2,7 +2,7 @@
 
 [![.github/workflows/main.yml](https://github.com/OpenAstronomy/install-package/actions/workflows/test_action.yml/badge.svg)](https://github.com/OpenAstronomy/install-package/actions/workflows/test_action.yml)
 
-> ![IMPORTANT]
+> [!IMPORTANT]
 > This is a "fork" of https://github.com/ConorMacBride/install-package to adopt development as it is heavily used in OpenAstronomy's reuseable workflows.
 
 A GitHub action to install packages with apt on Linux, brew and brew cask on macOS and choco on Windows.
