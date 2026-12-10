@@ -1,6 +1,9 @@
 ## install-package
 
-[![.github/workflows/main.yml](https://github.com/ConorMacBride/install-package/actions/workflows/test_action.yml/badge.svg)](https://github.com/ConorMacBride/install-package/actions/workflows/test_action.yml)
+[![.github/workflows/main.yml](https://github.com/OpenAstronomy/install-package/actions/workflows/test_action.yml/badge.svg)](https://github.com/OpenAstronomy/install-package/actions/workflows/test_action.yml)
+
+> ![IMPORTANT]
+> This is a "fork" of https://github.com/ConorMacBride/install-package to adopt development as it is heavily used in OpenAstronomy's reuseable workflows.
 
 A GitHub action to install packages with apt on Linux, brew and brew cask on macOS and choco on Windows.
 
@@ -20,7 +23,7 @@ jobs:
     name: Test code
     runs-on: ubuntu-latest
     steps:
-      - uses: ConorMacBride/install-package@v1
+      - uses: OpenAstronomy/install-package@v1
         with:
           brew: hello yq
           brew-cask: MacVim
@@ -43,7 +46,7 @@ jobs:
       matrix: ...
     steps:
       - ...
-      - uses: ConorMacBride/install-package@v1
+      - uses: OpenAstronomy/install-package@v1
         with:
           brew: openjpeg
           apt: libopenjp2-7
@@ -63,7 +66,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # ... this step:
-      - uses: ConorMacBride/install-package@v1
+      - uses: OpenAstronomy/install-package@v1
         with:
           apt: libopenjp2-7
       # ... should probably be replaced with this step:
@@ -72,4 +75,4 @@ jobs:
 
 If you want to use the latest available version of this action instead
 of hard-coding a specific version, you can replace
-``ConorMacBride/install-package@v1`` by ``ConorMacBride/install-package@main``.
+``OpenAstronomy/install-package@v1`` by ``OpenAstronomy/install-package@main``.
